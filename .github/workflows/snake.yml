@@ -17,7 +17,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           path: src
-      - run: python3 src/.github/scripts/cards.py "${{ github.repository_owner }}" dist
+      - run: |
+          sudo chown -R "$USER" dist  # snk's container leaves dist owned by root
+          python3 src/.github/scripts/cards.py "${{ github.repository_owner }}" dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: crazy-max/ghaction-github-pages@v4
