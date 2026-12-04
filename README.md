@@ -17,4 +17,11 @@ web: nxeu.one
   <img alt="contribution snake" src="https://raw.githubusercontent.com/NaruseNia/narusenia/output/github-snake.svg">
 </picture>
 
-<img height="160" alt="stats" src="https://github-readme-stats.vercel.app/api?username=NaruseNia&show_icons=true&hide_border=true&bg_color=00000000"> <img height="160" alt="top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NaruseNia&layout=compact&hide_border=true&bg_color=00000000">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NaruseNia/narusenia/output/stats-dark.svg">
+  <img alt="GitHub stats" src="https://raw.githubusercontent.com/NaruseNia/narusenia/output/stats.svg">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NaruseNia/narusenia/output/langs-dark.svg">
+  <img alt="Most used languages" src="https://raw.githubusercontent.com/NaruseNia/narusenia/output/langs.svg">
+</picture>
